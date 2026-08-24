@@ -10,14 +10,9 @@ using System.Windows.Forms;
 
 namespace console_POS
 {
-    public partial class Form1 : Form
+    internal class Program
     {
-        public Form1()
-        {
-            InitializeComponent();
-        }
-
-        private void Form1_Load(object sender, EventArgs e)
+        static void Main(string[] args)
         {
             DisplayMenu();
 
@@ -39,5 +34,4 @@ namespace console_POS
             Console.Write("Please select an option: ");
         }
     }
-    
 }
